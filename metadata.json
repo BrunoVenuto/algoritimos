@@ -1,0 +1,5 @@
+{
+  "name": "Sorting Benchmark Lab",
+  "description": "A comprehensive tool for benchmarking sorting algorithms (Bubble, Selection, Insertion, Merge, Quick) across various data sizes and distributions.",
+  "requestFramePermissions": []
+}
